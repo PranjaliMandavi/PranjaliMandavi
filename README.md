@@ -59,7 +59,7 @@ Building practical security projects that connect technical telemetry, vulnerabi
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Domain | Highlights |
 | :--- | :--- | :--- |
