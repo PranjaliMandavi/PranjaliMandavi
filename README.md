@@ -16,7 +16,7 @@ Building practical security projects that connect technical telemetry, vulnerabi
 
 ---
 
-## 🎯 Core Focus
+##  Core Focus
 
 <p>
   <img src="https://img.shields.io/badge/GRC_%26_Compliance-4F46E5?style=flat-square" />
@@ -26,7 +26,7 @@ Building practical security projects that connect technical telemetry, vulnerabi
   <img src="https://img.shields.io/badge/Technology_Risk-7C3AED?style=flat-square" />
 </p>
 
-## 🏅 Certifications & Standards
+##  Certifications & Standards
 
 <p>
   <img src="https://img.shields.io/badge/ISO%2FIEC_27701%3A2025-Lead_Auditor-0284C7?style=for-the-badge" />
@@ -41,7 +41,7 @@ Building practical security projects that connect technical telemetry, vulnerabi
   <img src="https://img.shields.io/badge/Third--Party_Risk-TPRM-6D28D9?style=flat-square" />
 </p>
 
-## 🛠️ Tech & Security Stack
+##  Tech & Security Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
